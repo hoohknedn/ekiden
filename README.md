@@ -3,7 +3,7 @@
 Single-file web app for GPX route flyover visualization.
 
 ## Deploy with GitHub Pages
-1. Create a GitHub repository (e.g. `3d-run-flyover`).
+1. Create a GitHub repository (e.g. `ekiden`).
 2. Upload `index.html` to the repository root.
 3. Open **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**.
